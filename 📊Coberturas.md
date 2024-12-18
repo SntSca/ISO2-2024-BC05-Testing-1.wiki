@@ -7,3 +7,9 @@
 * Para comprobar dicha cobertura de pruebas, acceda a este enlace:
 * [Enlace a localización](https://github.com/SntSca/ISO2-2024-BC05-Testing-1/tree/main/Pruebas/Ejercicio%201/target/site)
 * Tras acceder busque la dirección web de 'site.XML'
+
+## **Cobertura Coverage As**
+ 
+![imagen](https://github.com/user-attachments/assets/47251d6c-d588-43da-a2a7-3d47eda2a471)
+
+* Si realizamos la cobertura desde *Coverage As* de Eclipse nos puede facilitar una idea de aquellas coverturas, aunque sería más exacta la realizada anteriormente con Jacoco
