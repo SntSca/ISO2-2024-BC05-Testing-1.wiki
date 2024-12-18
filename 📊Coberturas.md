@@ -5,4 +5,5 @@
 * Una vez realizadas las pruebas mediante el uso de la herramienta Jacoco, obtenemos la cobertura de nuestras pruebas realizadas, para este caso hemos obtenido una cobertura de pruebas de un 89%.
 
 * Para comprobar dicha cobertura de pruebas, acceda a este enlace:
-* 
+* [Enlace a localización](https://github.com/SntSca/ISO2-2024-BC05-Testing-1/tree/main/Pruebas/Ejercicio%201/target/site)
+* Tras acceder busque la dirección web de 'site.XML'
